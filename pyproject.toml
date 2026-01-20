@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "todo"
+version = "0.1.0"
+description = "A simple todo CLI"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "typer>=0.9",
+]
+
+[project.scripts]
+todo = "todo.cli:app"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

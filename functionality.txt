@@ -1,0 +1,9 @@
+cli application todo:
+
+application name: todo
+
+commands: 
+- add
+- remove
+- display
+- check
